@@ -1,22 +1,414 @@
 {
-  "_comment": "Karty spoza pokemon-tcg-data, dopisywane przez tools/build_data.py do wskazanego zestawu. Pomijane, gdy karta o tym id pojawi się w bazie. MEP 094–110: promki Mega Evolution Black Star Promos wydane z produktami 30th Celebration (źródła: Bulbapedia „MEP Black Star Promos”, TCGCollector „Mega Evolution Promos”).",
+  "_comment": "Karty spoza pokemon-tcg-data, dopisywane przez tools/build_data.py do wskazanego zestawu. Pomijane, gdy karta o tym id pojawi się w bazie. MEP 094–110: promki Mega Evolution Black Star Promos wydane z produktami 30th Celebration (źródła: Bulbapedia „MEP Black Star Promos”, TCGCollector „Mega Evolution Promos”). Zestawy w „sets” (np. McDonald's Collection 2026, kod M26) są dodawane, gdy bazy ich nie ma.",
   "cards": [
-    { "set": "me55", "id": "mep-94",  "number": "MEP094", "name": "Alolan Exeggutor", "dex": [103], "subtypes": ["Stage 1"] },
-    { "set": "me55", "id": "mep-95",  "number": "MEP095", "name": "Lucario",          "dex": [448], "subtypes": ["Stage 1"] },
-    { "set": "me55", "id": "mep-96",  "number": "MEP096", "name": "Moltres",          "dex": [146], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-97",  "number": "MEP097", "name": "Articuno",         "dex": [144], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-98",  "number": "MEP098", "name": "Zapdos",           "dex": [145], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-99",  "number": "MEP099", "name": "Greninja ex",      "dex": [658], "subtypes": ["Stage 2", "ex"] },
-    { "set": "me55", "id": "mep-100", "number": "MEP100", "name": "Sylveon ex",       "dex": [700], "subtypes": ["Stage 1", "ex"] },
-    { "set": "me55", "id": "mep-101", "number": "MEP101", "name": "Nidorina",         "dex": [30],  "subtypes": ["Stage 1"] },
-    { "set": "me55", "id": "mep-102", "number": "MEP102", "name": "Victini",          "dex": [494], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-103", "number": "MEP103", "name": "Zeraora",          "dex": [807], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-104", "number": "MEP104", "name": "Mewtwo",           "dex": [150], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-105", "number": "MEP105", "name": "Mew",              "dex": [151], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-106", "number": "MEP106", "name": "Ditto",            "dex": [132], "subtypes": ["Basic"] },
-    { "set": "me55", "id": "mep-107", "number": "MEP107", "name": "Pikachu ex",       "dex": [25],  "subtypes": ["Basic", "ex"] },
-    { "set": "me55", "id": "mep-108", "number": "MEP108", "name": "Espeon ex",        "dex": [196], "subtypes": ["Stage 1", "ex"] },
-    { "set": "me55", "id": "mep-109", "number": "MEP109", "name": "Pikachu ex",       "dex": [25],  "subtypes": ["Basic", "ex"] },
-    { "set": "me55", "id": "mep-110", "number": "MEP110", "name": "Umbreon ex",       "dex": [197], "subtypes": ["Stage 1", "ex"] }
+    {
+      "set": "me55",
+      "id": "mep-94",
+      "number": "MEP094",
+      "name": "Alolan Exeggutor",
+      "dex": [
+        103
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-95",
+      "number": "MEP095",
+      "name": "Lucario",
+      "dex": [
+        448
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-96",
+      "number": "MEP096",
+      "name": "Moltres",
+      "dex": [
+        146
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-97",
+      "number": "MEP097",
+      "name": "Articuno",
+      "dex": [
+        144
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-98",
+      "number": "MEP098",
+      "name": "Zapdos",
+      "dex": [
+        145
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-99",
+      "number": "MEP099",
+      "name": "Greninja ex",
+      "dex": [
+        658
+      ],
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-100",
+      "number": "MEP100",
+      "name": "Sylveon ex",
+      "dex": [
+        700
+      ],
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-101",
+      "number": "MEP101",
+      "name": "Nidorina",
+      "dex": [
+        30
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-102",
+      "number": "MEP102",
+      "name": "Victini",
+      "dex": [
+        494
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-103",
+      "number": "MEP103",
+      "name": "Zeraora",
+      "dex": [
+        807
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-104",
+      "number": "MEP104",
+      "name": "Mewtwo",
+      "dex": [
+        150
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-105",
+      "number": "MEP105",
+      "name": "Mew",
+      "dex": [
+        151
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-106",
+      "number": "MEP106",
+      "name": "Ditto",
+      "dex": [
+        132
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-107",
+      "number": "MEP107",
+      "name": "Pikachu ex",
+      "dex": [
+        25
+      ],
+      "subtypes": [
+        "Basic",
+        "ex"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-108",
+      "number": "MEP108",
+      "name": "Espeon ex",
+      "dex": [
+        196
+      ],
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-109",
+      "number": "MEP109",
+      "name": "Pikachu ex",
+      "dex": [
+        25
+      ],
+      "subtypes": [
+        "Basic",
+        "ex"
+      ]
+    },
+    {
+      "set": "me55",
+      "id": "mep-110",
+      "number": "MEP110",
+      "name": "Umbreon ex",
+      "dex": [
+        197
+      ],
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-1",
+      "number": "1",
+      "name": "Decidueye",
+      "dex": [
+        724
+      ],
+      "subtypes": [
+        "Stage 2"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-2",
+      "number": "2",
+      "name": "Chandelure",
+      "dex": [
+        609
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-3",
+      "number": "3",
+      "name": "Palafin",
+      "dex": [
+        964
+      ],
+      "subtypes": [
+        "Stage 1"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-4",
+      "number": "4",
+      "name": "Pikachu",
+      "dex": [
+        25
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-5",
+      "number": "5",
+      "name": "Mimikyu",
+      "dex": [
+        778
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-6",
+      "number": "6",
+      "name": "Lucario",
+      "dex": [
+        448
+      ],
+      "subtypes": [
+        "Stage 1"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-7",
+      "number": "7",
+      "name": "Hawlucha",
+      "dex": [
+        701
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-8",
+      "number": "8",
+      "name": "Tyranitar",
+      "dex": [
+        248
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-9",
+      "number": "9",
+      "name": "Absol",
+      "dex": [
+        359
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-10",
+      "number": "10",
+      "name": "Zoroark",
+      "dex": [
+        571
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-11",
+      "number": "11",
+      "name": "Metagross",
+      "dex": [
+        376
+      ],
+      "subtypes": [
+        "Stage 2"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-12",
+      "number": "12",
+      "name": "Jirachi",
+      "dex": [
+        385
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-13",
+      "number": "13",
+      "name": "Eevee",
+      "dex": [
+        133
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-14",
+      "number": "14",
+      "name": "Snorlax",
+      "dex": [
+        143
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd26",
+      "id": "mcd26-15",
+      "number": "15",
+      "name": "Wooloo",
+      "dex": [
+        831
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "id": "mcd26",
+      "name": "McDonald's Collection 2026",
+      "series": "Other",
+      "printedTotal": 15,
+      "total": 15,
+      "releaseDate": "2026/11/10",
+      "ptcgoCode": "M26",
+      "images": {}
+    }
   ]
 }

@@ -6,8 +6,8 @@
 
 // ===== Stałe =====
 // Wersja aplikacji — podbijaj razem z VERSION w sw.js przy każdej zmianie plików
-const APP_VERSION = '19';
-const APP_DATE = '2026-11-09';
+const APP_VERSION = '20';
+const APP_DATE = '2026-12-05';
 const LS_KEY = 'pokedex-tcg:v1';
 const SPRITE = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
 const ART = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`;
@@ -360,6 +360,7 @@ async function loadData() {
   S.pokemon.forEach(pk => S.byId.set(pk.id, pk));
   S.maxId = Math.max(...S.pokemon.map(pk => pk.id));
 
+  S.variantHints = c.variants || {};   // znane warianty kart dopisanych ręcznie (np. McDonald's: holo / zwykła)
   S.sets = c.sets.map(([id, name, series, total, date, code, symbol, logo], i) => ({ i, id, name, series, total, date, code, symbol, logo }));
   S.cards = c.cards.map(r => {
     const set = S.sets[r[0]];
@@ -783,6 +784,7 @@ function availableVariants(c) {
     else if (/holo|foil/.test(v)) out.add('Holo');
     else if (v) out.add('Normal');
   }
+  for (const v of (!out.size && S.variantHints?.[c.id]) || []) out.add(v);
   const pw = !out.size && typeof priceCache === 'function' ? priceCache()[c.id]?.pw : null;
   if (pw) {
     for (const r of [...pw.tcg, ...pw.cm]) {

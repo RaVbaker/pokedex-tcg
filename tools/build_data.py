@@ -83,9 +83,19 @@ def build_pokemon():
 
 def build_cards():
     sets = json.loads(fetch(TCG + "sets/en.json", "tcg/sets.json"))
+    # zestawy spoza bazy (tools/extra_cards.json → „sets”), gdy baza ich jeszcze nie ma
+    with open(os.path.join(ROOT, "tools", "extra_cards.json"), encoding="utf-8") as f:
+        extra_all = json.load(f)
+    have = {s["id"] for s in sets}
+    extra_sets = [s for s in extra_all.get("sets", []) if s["id"] not in have]
+    sets += extra_sets
     sets.sort(key=lambda s: (s.get("releaseDate", ""), s["id"]))
 
+    extra_ids = {s["id"] for s in extra_sets}
+
     def get(s):
+        if s["id"] in extra_ids:
+            return s, []
         return s, json.loads(fetch(TCG + f"cards/en/{s['id']}.json", f"tcg/cards/{s['id']}.json"))
 
     with ThreadPoolExecutor(12) as ex:
@@ -94,15 +104,19 @@ def build_cards():
     # karty spoza bazy (np. promki MEP z 30th Celebration) — tools/extra_cards.json;
     # pomijane, gdy baza ma już kartę o tym id
     known = {c["id"] for _, cards in loaded for c in cards}
-    with open(os.path.join(ROOT, "tools", "extra_cards.json"), encoding="utf-8") as f:
-        extra = json.load(f)["cards"]
+    extra = extra_all["cards"]
+    variants = {}
     for s, cards in loaded:
         for e in extra:
             if e["set"] != s["id"] or e["id"] in known:
                 continue
+            # znany wariant (np. McDonald's: część kart tylko holo, reszta tylko zwykła)
+            if s["id"] in extra_ids or "holo" in e:
+                variants[e["id"]] = ["Holo"] if e.get("holo") else ["Normal"]
             cards.append({
                 "id": e["id"], "number": e["number"], "name": e["name"],
-                "rarity": e.get("rarity", "Promo"), "supertype": e.get("supertype", "Pokémon"),
+                "rarity": e.get("rarity", "Promo"),
+                "supertype": e.get("supertype", "Pokémon"),
                 "subtypes": e.get("subtypes", []), "nationalPokedexNumbers": e.get("dex", []),
                 "images": {"small": e.get("img") or f"https://images.scrydex.com/pokemon/{e['id']}/small"},
             })
@@ -143,7 +157,7 @@ def build_cards():
                 row += [cid, img]
             out_cards.append(row)
     return {"sets": out_sets, "rarities": rarities, "subtypes": subtypes, "supertypes": supertypes,
-            "etypes": etypes, "artists": artists, "cards": out_cards}
+            "etypes": etypes, "artists": artists, "variants": variants, "cards": out_cards}
 
 
 def main():
