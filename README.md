@@ -48,7 +48,7 @@ Settings → Pages → Source: *Deploy from a branch* → `main` / `/ (root)`. P
 |---|---|---|
 | `data/pokemon.json` | [PokeAPI](https://github.com/PokeAPI/pokeapi) (CSV) | `[nr, nazwa, [typy], wzrost dm, waga hg, generacja]` |
 | `data/cards.json` | [pokemon-tcg-data](https://github.com/PokemonTCG/pokemon-tcg-data) | zestawy (z symbolami) + wszystkie karty: Pokémon, trenerzy, energie |
-| `tools/extra_cards.json` | ręcznie | karty, których brak w pokemon-tcg-data, dopisywane do zestawu przy budowaniu (np. promki MEP 094–110 z 30th Celebration; w widoku zestawu liczone osobno jako „+ promo”) oraz całe zestawy, których baza nie ma (McDonald's Collection 2026, M26 — z informacją, które karty są holo) |
+| `tools/extra_cards.json` | ręcznie | karty, których brak w pokemon-tcg-data, dopisywane do zestawu przy budowaniu (np. promki MEP 094–110 z 30th Celebration; w widoku zestawu liczone osobno jako „+ promo”) oraz całe zestawy, których baza nie ma (McDonald's Collection 2023 Match Battle, 2024 Dragon Discovery i 2026 — z informacją, które karty są holo) |
 
 Obrazki stworków ładują się z [PokeAPI/sprites](https://github.com/PokeAPI/sprites), obrazki kart z `images.pokemontcg.io` / `images.scrydex.com`.
 
