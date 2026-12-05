@@ -1,6 +1,379 @@
 {
-  "_comment": "Karty spoza pokemon-tcg-data, dopisywane przez tools/build_data.py do wskazanego zestawu. Pomijane, gdy karta o tym id pojawi się w bazie. MEP 094–110: promki Mega Evolution Black Star Promos wydane z produktami 30th Celebration (źródła: Bulbapedia „MEP Black Star Promos”, TCGCollector „Mega Evolution Promos”). Zestawy w „sets” (np. McDonald's Collection 2026, kod M26) są dodawane, gdy bazy ich nie ma.",
+  "_comment": "Karty spoza pokemon-tcg-data, dopisywane przez tools/build_data.py do wskazanego zestawu. Pomijane, gdy karta o tym id pojawi się w bazie. MEP 094–110: promki Mega Evolution Black Star Promos wydane z produktami 30th Celebration (źródła: Bulbapedia „MEP Black Star Promos”, TCGCollector „Mega Evolution Promos”). Zestawy w „sets” (McDonald's Collection 2023 Match Battle, 2024 Dragon Discovery, 2026) są dodawane, gdy bazy ich nie ma.",
   "cards": [
+    {
+      "set": "mcd23",
+      "id": "mcd23-1",
+      "number": "1",
+      "name": "Sprigatito",
+      "dex": [
+        906
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-2",
+      "number": "2",
+      "name": "Fuecoco",
+      "dex": [
+        909
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-3",
+      "number": "3",
+      "name": "Quaxly",
+      "dex": [
+        912
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-4",
+      "number": "4",
+      "name": "Cetoddle",
+      "dex": [
+        974
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-5",
+      "number": "5",
+      "name": "Cetitan",
+      "dex": [
+        975
+      ],
+      "subtypes": [
+        "Stage 1"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-6",
+      "number": "6",
+      "name": "Pikachu",
+      "dex": [
+        25
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-7",
+      "number": "7",
+      "name": "Pawmi",
+      "dex": [
+        921
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-8",
+      "number": "8",
+      "name": "Kilowattrel",
+      "dex": [
+        941
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-9",
+      "number": "9",
+      "name": "Flittle",
+      "dex": [
+        955
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-10",
+      "number": "10",
+      "name": "Sandaconda",
+      "dex": [
+        844
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-11",
+      "number": "11",
+      "name": "Klawf",
+      "dex": [
+        950
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-12",
+      "number": "12",
+      "name": "Blissey",
+      "dex": [
+        242
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-13",
+      "number": "13",
+      "name": "Tandemaus",
+      "dex": [
+        924
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-14",
+      "number": "14",
+      "name": "Cyclizar",
+      "dex": [
+        967
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd23",
+      "id": "mcd23-15",
+      "number": "15",
+      "name": "Kirlia",
+      "dex": [
+        281
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-1",
+      "number": "1",
+      "name": "Charizard",
+      "dex": [
+        6
+      ],
+      "subtypes": [
+        "Stage 2"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-2",
+      "number": "2",
+      "name": "Pikachu",
+      "dex": [
+        25
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-3",
+      "number": "3",
+      "name": "Miraidon",
+      "dex": [
+        1008
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-4",
+      "number": "4",
+      "name": "Jigglypuff",
+      "dex": [
+        39
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-5",
+      "number": "5",
+      "name": "Hatenna",
+      "dex": [
+        856
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-6",
+      "number": "6",
+      "name": "Dragapult",
+      "dex": [
+        887
+      ],
+      "subtypes": [
+        "Stage 2"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-7",
+      "number": "7",
+      "name": "Quagsire",
+      "dex": [
+        195
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-8",
+      "number": "8",
+      "name": "Koraidon",
+      "dex": [
+        1007
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-9",
+      "number": "9",
+      "name": "Umbreon",
+      "dex": [
+        197
+      ],
+      "subtypes": [
+        "Stage 1"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-10",
+      "number": "10",
+      "name": "Hydreigon",
+      "dex": [
+        635
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-11",
+      "number": "11",
+      "name": "Roaring Moon",
+      "dex": [
+        1005
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-12",
+      "number": "12",
+      "name": "Dragonite",
+      "dex": [
+        149
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "holo": true
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-13",
+      "number": "13",
+      "name": "Eevee",
+      "dex": [
+        133
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-14",
+      "number": "14",
+      "name": "Rayquaza",
+      "dex": [
+        384
+      ],
+      "subtypes": [
+        "Basic"
+      ]
+    },
+    {
+      "set": "mcd24",
+      "id": "mcd24-15",
+      "number": "15",
+      "name": "Drampa",
+      "dex": [
+        780
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "holo": true
+    },
     {
       "set": "me55",
       "id": "mep-94",
@@ -400,6 +773,26 @@
     }
   ],
   "sets": [
+    {
+      "id": "mcd23",
+      "name": "McDonald's Collection 2023 (Match Battle)",
+      "series": "Other",
+      "printedTotal": 15,
+      "total": 15,
+      "releaseDate": "2023/09/12",
+      "ptcgoCode": "M23",
+      "images": {}
+    },
+    {
+      "id": "mcd24",
+      "name": "McDonald's Collection 2024 (Dragon Discovery)",
+      "series": "Other",
+      "printedTotal": 15,
+      "total": 15,
+      "releaseDate": "2024/12/04",
+      "ptcgoCode": "M24",
+      "images": {}
+    },
     {
       "id": "mcd26",
       "name": "McDonald's Collection 2026",
